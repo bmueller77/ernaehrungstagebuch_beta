@@ -6,7 +6,9 @@ Hier liegen Testversionen der Android-App „Ernährungstagebuch – Mein Weg zu
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.14.20.8 | 147 | [Ernaehrungstagebuch-1.14.20.8.apk](apk/Ernaehrungstagebuch-1.14.20.8.apk) | `dcbec1724bceef2755a7200e4c512fc6e81cb1573af89a9a45f566cf95bc3eef` |
+| 1.14.21.8 | 148 | [Ernaehrungstagebuch-1.14.21.8.apk](apk/Ernaehrungstagebuch-1.14.21.8.apk) | `45aa7c2f02a8936ed21131bfac46125fa69bcc7bb749d6b82a5b0912c440d30b` |
+
+Stand: 29.11.2026
 
 ## Installieren
 
@@ -19,3 +21,11 @@ Alle Versionen sind mit demselben Schlüssel signiert. SHA-256 des Zertifikats:
 `e66aa839343780b27a6a3efc3e55ad083948ff8b23b15eeb99ae9c6730b33b94`
 
 Die App hat keine Internet-Berechtigung. Alle Daten bleiben verschlüsselt auf dem Gerät.
+
+## Frühere Versionen
+
+Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Geschichte dieses Repositorys.
+
+| Version | Build | SHA-256 |
+|---|---|---|
+| 1.14.20.8 | 147 | `dcbec1724bceef2755a7200e4c512fc6e81cb1573af89a9a45f566cf95bc3eef` |
