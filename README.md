@@ -22,6 +22,13 @@ Alle Versionen sind mit demselben Schlüssel signiert. SHA-256 des Zertifikats:
 
 Die App hat keine Internet-Berechtigung. Alle Daten bleiben verschlüsselt auf dem Gerät.
 
+## Lebensmitteltabelle
+
+Zum Prüfen durch die Ernährungsberatung: alle Lebensmittel der App mit Nährwerten, üblicher Einheit
+(Auswahlliste) mit Gewicht und Portionen je Gruppe der Ernährungspyramide.
+[Lebensmitteltabelle.xlsx herunterladen](lebensmittel/Lebensmitteltabelle.xlsx), Anleitung in
+[lebensmittel/README.md](lebensmittel/README.md).
+
 ## Frühere Versionen
 
 Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Geschichte dieses Repositorys.
