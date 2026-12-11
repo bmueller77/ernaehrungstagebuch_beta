@@ -6,7 +6,7 @@ Hier liegen Testversionen der Android-App „Ernährungstagebuch – Mein Weg zu
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.25.28.12 | 160 | [Ernaehrungstagebuch-1.25.28.12.apk](apk/Ernaehrungstagebuch-1.25.28.12.apk) | `bc2343c49c3b4837bf3fd0eab59defa71d96eaa390e3abfd447b85e7f593db43` |
+| 1.25.29.13 | 161 | [Ernaehrungstagebuch-1.25.29.13.apk](apk/Ernaehrungstagebuch-1.25.29.13.apk) | `0b7d2df02aae98028c5719fd8e7d60efd16dd7ed9c6dd8cb4d76e67ace419d13` |
 
 Stand: 11.12.2026
 
@@ -35,6 +35,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.25.28.12 | 160 | `bc2343c49c3b4837bf3fd0eab59defa71d96eaa390e3abfd447b85e7f593db43` |
 | 1.23.28.12 | 159 | `773cb1aede10388910a330d21c6639cd11579dd9a4bbe7d74633bb9015dfcfe3` |
 | 1.22.28.12 | 158 | `ccea4593a56dd2febeb3863d077ff30f62a3a35f74b676b67ff62a632fd93a92` |
 | 1.21.28.12 | 157 | `b8717c5dbab790de7dbfbf7b9f6da3164de2210876edfd0e0d47b6180f2ea52c` |
