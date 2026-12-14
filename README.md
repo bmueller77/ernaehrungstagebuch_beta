@@ -7,7 +7,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.38.46.22 | 182 | [Vitalbuch-1.38.46.22.apk](apk/Vitalbuch-1.38.46.22.apk) | `655bb25f91ec5ec9a5d97739bebc6aa9559b348a978a7ae396b48ff4b67e5457` |
+| 1.38.48.22 | 183 | [Vitalbuch-1.38.48.22.apk](apk/Vitalbuch-1.38.48.22.apk) | `8c54447ac6a59d82609e77dcfcafc2176f9ab330189de969be9a2d95b8ffeb18` |
 
 Stand: 14.12.2026
 
@@ -36,6 +36,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.38.46.22 | 182 | `655bb25f91ec5ec9a5d97739bebc6aa9559b348a978a7ae396b48ff4b67e5457` |
 | 1.38.45.22 | 181 | `7f61b83482626cbbb64fc7d5e4e1d9e318fae60ae4e11a1b244818c69dbd7d8a` |
 | 1.38.44.22 | 180 | `27e814e28a89c4a0c8eb34dff2d408332d7669cd1d25f73427befbac13ffc970` |
 | 1.38.43.22 | 179 | `c1b5e5ec2afff65d24d14620cb05edf907ce75327fe6021412cee628b8c1b4ec` |
