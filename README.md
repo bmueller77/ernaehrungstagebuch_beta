@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.56.93.29 | 205 | [Vitalbuch-1.56.93.29.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.93.29.apk) | `8076ce2f31d6709178db45eab83e43162ce223d22ecc74974121fe938e105093` |
+| 1.56.94.30 | 206 | [Vitalbuch-1.56.94.30.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.94.30.apk) | `5ff24354d5103ce65c508212b2463605dc3c11d0193e8b26c881647c03097e03` |
 
 Stand: 15.12.2026
 
@@ -20,7 +20,8 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Filter „Schlaf“ blendet auch Aufstehen und Zubettgehen aus
+- Bugfix: Lebensmittel-Seite mit großer Schrift wieder vollständig
+- Geschirrliste: „Leergewicht: … g“
 
 ## Installieren
 
@@ -61,6 +62,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.56.93.29 | 205 | `8076ce2f31d6709178db45eab83e43162ce223d22ecc74974121fe938e105093` |
 | 1.56.92.29 | 204 | `e6da04d030b764ce5d7572b75c79ee1bd35562bd0fd921ca4aa607b0d922e437` |
 | 1.56.91.29 | 203 | `681fddb40a3753fbaea9705706c7ce69aac58657fd233a2095913661020e61db` |
 | 1.56.87.29 | 202 | `da613b83c3a72dbc2f7ae713814d89b83a51b123137aa464831187910e2c01f3` |

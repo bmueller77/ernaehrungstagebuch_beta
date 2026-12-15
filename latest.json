@@ -1,11 +1,19 @@
 {
-  "version": "1.56.93.29",
-  "build": 205,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.93.29.apk",
-  "sha256": "8076ce2f31d6709178db45eab83e43162ce223d22ecc74974121fe938e105093",
+  "version": "1.56.94.30",
+  "build": 206,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.94.30.apk",
+  "sha256": "5ff24354d5103ce65c508212b2463605dc3c11d0193e8b26c881647c03097e03",
   "date": "2026-12-15",
-  "commit": "ff202ea9e576216c7947257b022011be022532f8",
+  "commit": "460a52614088560476151a3274af3f7834b3dcaa",
   "history": [
+    {
+      "build": 206,
+      "version": "1.56.94.30",
+      "neu": [
+        "Bugfix: Lebensmittel-Seite mit großer Schrift wieder vollständig",
+        "Geschirrliste: „Leergewicht: … g“"
+      ]
+    },
     {
       "build": 205,
       "version": "1.56.93.29",
