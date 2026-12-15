@@ -1,5 +1,8 @@
 # Vitalbuch Beta
 
+<p align="center"><img src="qr/vitalbuch-beta-qr.png" width="220" alt="QR-Code zu dieser Seite"></p>
+<p align="center">Zum Weitergeben: QR-Code mit der Handykamera scannen, dann öffnet sich diese Seite.</p>
+
 Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundheit“ (bis Dezember 2026
 „Ernährungstagebuch“) zum Herunterladen.
 
