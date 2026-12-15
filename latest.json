@@ -1,11 +1,19 @@
 {
-  "version": "1.56.94.30",
-  "build": 206,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.94.30.apk",
-  "sha256": "5ff24354d5103ce65c508212b2463605dc3c11d0193e8b26c881647c03097e03",
+  "version": "1.57.94.31",
+  "build": 207,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.57.94.31.apk",
+  "sha256": "d4f6eb6551ae73454663aa7e4e9bd9e845bbbbe7a0a40c7b8d31bf260db2a659",
   "date": "2026-12-15",
-  "commit": "460a52614088560476151a3274af3f7834b3dcaa",
+  "commit": "a2b577589fa2178caed3fc25da9646a78169b2b5",
   "history": [
+    {
+      "build": 207,
+      "version": "1.57.94.31",
+      "neu": [
+        "Bugfix: Hinweis beim Löschen eines benutzten Lebensmittels sichtbar",
+        "Treffer aus der Datenbank mit einem Tipp übernehmen"
+      ]
+    },
     {
       "build": 206,
       "version": "1.56.94.30",
