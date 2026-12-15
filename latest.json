@@ -1,11 +1,19 @@
 {
-  "version": "1.54.84.29",
-  "build": 200,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.54.84.29.apk",
-  "sha256": "c979d4bf2e6609697a47444995e1898433996d4679fd03c3d84bfa5e34abc603",
+  "version": "1.55.85.29",
+  "build": 201,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.55.85.29.apk",
+  "sha256": "8c91f26f12954a74f2df99c52afda141429df3cee9d871f8a760107ed156c96d",
   "date": "2026-12-15",
-  "commit": "8d19cdf0367c4005d380ef40e90c0a774ddc0f37",
+  "commit": "cf4041b042e1270bd6adae0d72bd72a9be0bf70c",
   "history": [
+    {
+      "build": 201,
+      "version": "1.55.85.29",
+      "neu": [
+        "Durchsichtigkeit bis 100 %",
+        "Medikamente: „Darf nachgeholt werden“"
+      ]
+    },
     {
       "build": 200,
       "version": "1.54.84.29",
