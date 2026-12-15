@@ -1,11 +1,18 @@
 {
-  "version": "1.57.94.31",
-  "build": 207,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.57.94.31.apk",
-  "sha256": "d4f6eb6551ae73454663aa7e4e9bd9e845bbbbe7a0a40c7b8d31bf260db2a659",
+  "version": "1.58.94.31",
+  "build": 208,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.58.94.31.apk",
+  "sha256": "a630d9ac43e124923bc0fc195e639c7f3d46a50efdea94c8979456f07c2c1073",
   "date": "2026-12-15",
-  "commit": "a2b577589fa2178caed3fc25da9646a78169b2b5",
+  "commit": "a38942dc243b84964d78086492a6a0b22bebcaa1",
   "history": [
+    {
+      "build": 208,
+      "version": "1.58.94.31",
+      "neu": [
+        "Nachholen: Frist in Stunden und stündliche Erinnerung"
+      ]
+    },
     {
       "build": 207,
       "version": "1.57.94.31",
