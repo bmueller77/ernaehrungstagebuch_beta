@@ -1,11 +1,21 @@
 {
-  "version": "1.56.87.29",
-  "build": 202,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.87.29.apk",
-  "sha256": "da613b83c3a72dbc2f7ae713814d89b83a51b123137aa464831187910e2c01f3",
+  "version": "1.56.91.29",
+  "build": 203,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.91.29.apk",
+  "sha256": "681fddb40a3753fbaea9705706c7ce69aac58657fd233a2095913661020e61db",
   "date": "2026-12-15",
-  "commit": "d3ff1b2e47134e019adde4647d1e4ce79faf59ff",
+  "commit": "0c8e4e47107da8a6892f15ca111273962c6f99ec",
   "history": [
+    {
+      "build": 203,
+      "version": "1.56.91.29",
+      "neu": [
+        "Gewählter Reiter unten invertiert",
+        "Frist beim Nachholen sofort sichtbar",
+        "Hinweis, wo sich der Ton der Erinnerungen einstellen lässt",
+        "Blattgrün für Hauptknöpfe und gewählten Reiter"
+      ]
+    },
     {
       "build": 202,
       "version": "1.56.87.29",
