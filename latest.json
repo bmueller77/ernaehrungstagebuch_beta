@@ -1,0 +1,52 @@
+{
+  "version": "1.51.82.26",
+  "build": 196,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.51.82.26.apk",
+  "sha256": "750033e7e1a7b3a2ad4603adf8cf38ed3317dbc658afb988aa34b2cf7d1f027e",
+  "date": "2026-12-15",
+  "commit": "b68a0b644006ad2dc38740dca8d9b52474137ef9",
+  "history": [
+    {
+      "build": 196,
+      "version": "1.51.82.26",
+      "neu": [
+        "QR-Code zur Beta-Seite unter Mehr",
+        "Update-Prüfung mit „Was ist neu“"
+      ]
+    },
+    {
+      "build": 195,
+      "version": "1.49.82.26",
+      "neu": [
+        "Nach Updates suchen"
+      ]
+    },
+    {
+      "build": 194,
+      "version": "1.48.82.26",
+      "neu": [
+        "„Sicherung“ statt „Backup“",
+        "Durchsichtigkeit von Karten und Balken einstellbar"
+      ]
+    },
+    {
+      "build": 193,
+      "version": "1.47.81.26",
+      "neu": [
+        "Ausführlichere Erinnerungen mit „Später“",
+        "Nachfrage, bevor ein Eintrag verloren geht",
+        "Eindeutige Knöpfe unter Fortschritt",
+        "Kürzere Hinweistexte",
+        "„Nicht nötig“ zählt nicht als genommen",
+        "Backup einrichten verständlicher",
+        "„Bericht senden“ statt „PDF-Export“",
+        "Hinweisschrift etwas größer",
+        "Lebensmittel anlegen einfacher",
+        "Knöpfe im Tagebuch leichter zu treffen",
+        "Grauer „Speichern“-Knopf beim Messwert erklärt",
+        "Uhrzeit auch eintippen",
+        "Assistent: Knöpfe fest unten"
+      ]
+    }
+  ]
+}

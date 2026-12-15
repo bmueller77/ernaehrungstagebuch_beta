@@ -10,12 +10,18 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.49.82.26 | 195 | [Vitalbuch-1.49.82.26.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.49.82.26.apk) | `64e74b3ea9858fd8bcb7ce7f6ff950e48a1ce302e83eefbb2b99aed09da3a353` |
+| 1.51.82.26 | 196 | [Vitalbuch-1.51.82.26.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.51.82.26.apk) | `750033e7e1a7b3a2ad4603adf8cf38ed3317dbc658afb988aa34b2cf7d1f027e` |
 
 Stand: 15.12.2026
 
-**Gibt es ein Update?** In der App steht unter Mehr › Nach Updates suchen die installierte Build-Nummer. Ist die
-Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen.
+**Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
+Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
+Update-Prüfung meldet die App neue Versionen selbst.
+
+### Was ist neu
+
+- QR-Code zur Beta-Seite unter Mehr
+- Update-Prüfung mit „Was ist neu“
 
 ## Installieren
 
@@ -27,7 +33,9 @@ Eine ältere Version wird dabei ersetzt, die eingetragenen Daten bleiben erhalte
 Alle Versionen sind mit demselben Schlüssel signiert. SHA-256 des Zertifikats:
 `e66aa839343780b27a6a3efc3e55ad083948ff8b23b15eeb99ae9c6730b33b94`
 
-Die App hat keine Internet-Berechtigung. Alle Daten bleiben verschlüsselt auf dem Gerät.
+Alle Daten bleiben verschlüsselt auf dem Gerät. Internet nutzt die App nur, wenn unter Mehr › Updates die
+Update-Prüfung eingeschaltet ist: Dann lädt sie einmal am Tag die Datei `latest.json` aus diesem Repository und
+sendet keine Tagebuchdaten.
 
 ## Lebensmitteltabelle
 
@@ -42,6 +50,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.49.82.26 | 195 | `64e74b3ea9858fd8bcb7ce7f6ff950e48a1ce302e83eefbb2b99aed09da3a353` |
 | 1.48.82.26 | 194 | `58a6489501ce3c9d018408bdc6671c34d07aa85243a0bfd1ccd2c56124f2823a` |
 | 1.47.81.26 | 193 | `fc8935eca0701213ed3078cd477963626ee59c38e6f7afe7fea5bc9538f66155` |
 | 1.46.69.26 | 192 | `d02d671103f3d92562bd289a8c02b1b959f166ec8cfba2ed105c1a523379a68f` |
