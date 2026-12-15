@@ -1,11 +1,20 @@
 {
-  "version": "1.53.83.26",
-  "build": 197,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.53.83.26.apk",
-  "sha256": "1bd1c931a86fa95c8004f6815956748ae93cf931b5e0d94cf18c027aa8aabd90",
+  "version": "1.53.83.29",
+  "build": 198,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.53.83.29.apk",
+  "sha256": "b68689199d47348ee77f4644a0e8f8201da610a64fcffebd84ae621e2d0c5a70",
   "date": "2026-12-15",
-  "commit": "bf703beccb20af8b83375d4df8437805154f8458",
+  "commit": "b45a7080ea7fb2160ca1ce3feff680f92b114527",
   "history": [
+    {
+      "build": 198,
+      "version": "1.53.83.29",
+      "neu": [
+        "Bugfix: PDF an Empfänger mit eigener Auswahl",
+        "Bugfix: Startmenge bei kalorienarmen Getränken",
+        "Bugfix: „ein Glas“ per Sprache bei Getränken in ml"
+      ]
+    },
     {
       "build": 197,
       "version": "1.53.83.26",

@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.53.83.26 | 197 | [Vitalbuch-1.53.83.26.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.53.83.26.apk) | `1bd1c931a86fa95c8004f6815956748ae93cf931b5e0d94cf18c027aa8aabd90` |
+| 1.53.83.29 | 198 | [Vitalbuch-1.53.83.29.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.53.83.29.apk) | `b68689199d47348ee77f4644a0e8f8201da610a64fcffebd84ae621e2d0c5a70` |
 
 Stand: 15.12.2026
 
@@ -20,9 +20,9 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Wartezeiten nach falscher PIN
-- Markenprodukte aus Open Food Facts importieren
-- Spracheingabe im Tagebuch
+- Bugfix: PDF an Empfänger mit eigener Auswahl
+- Bugfix: Startmenge bei kalorienarmen Getränken
+- Bugfix: „ein Glas“ per Sprache bei Getränken in ml
 
 ## Installieren
 
@@ -63,6 +63,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.53.83.26 | 197 | `1bd1c931a86fa95c8004f6815956748ae93cf931b5e0d94cf18c027aa8aabd90` |
 | 1.51.82.26 | 196 | `750033e7e1a7b3a2ad4603adf8cf38ed3317dbc658afb988aa34b2cf7d1f027e` |
 | 1.49.82.26 | 195 | `64e74b3ea9858fd8bcb7ce7f6ff950e48a1ce302e83eefbb2b99aed09da3a353` |
 | 1.48.82.26 | 194 | `58a6489501ce3c9d018408bdc6671c34d07aa85243a0bfd1ccd2c56124f2823a` |
