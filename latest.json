@@ -1,11 +1,18 @@
 {
-  "version": "1.56.92.29",
-  "build": 204,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.92.29.apk",
-  "sha256": "e6da04d030b764ce5d7572b75c79ee1bd35562bd0fd921ca4aa607b0d922e437",
+  "version": "1.56.93.29",
+  "build": 205,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.56.93.29.apk",
+  "sha256": "8076ce2f31d6709178db45eab83e43162ce223d22ecc74974121fe938e105093",
   "date": "2026-12-15",
-  "commit": "ca65f6b2e3aa2320a7cecaf142ccab404f5c2ce9",
+  "commit": "ff202ea9e576216c7947257b022011be022532f8",
   "history": [
+    {
+      "build": 205,
+      "version": "1.56.93.29",
+      "neu": [
+        "Filter „Schlaf“ blendet auch Aufstehen und Zubettgehen aus"
+      ]
+    },
     {
       "build": 204,
       "version": "1.56.92.29",
