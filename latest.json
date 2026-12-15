@@ -1,11 +1,21 @@
 {
-  "version": "1.58.94.31",
-  "build": 208,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.58.94.31.apk",
-  "sha256": "a630d9ac43e124923bc0fc195e639c7f3d46a50efdea94c8979456f07c2c1073",
+  "version": "1.58.94.35",
+  "build": 209,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.58.94.35.apk",
+  "sha256": "70b59013144f0fa0a63b1b6a8b1de40be82b7bc68d8d501da36cd3e9c144380a",
   "date": "2026-12-15",
-  "commit": "a38942dc243b84964d78086492a6a0b22bebcaa1",
+  "commit": "34e51e18c12fd91f6ead97084a86bf69447716da",
   "history": [
+    {
+      "build": 209,
+      "version": "1.58.94.35",
+      "neu": [
+        "Bugfix: Erinnerung verschwindet nach dem Abhaken",
+        "Bugfix: Nach Mitternacht zeigt das Tagebuch den neuen Tag",
+        "Bugfix: Käse mit 30 g statt Becher 150 g",
+        "Bugfix: Unmögliche Körperwerte werden abgewiesen"
+      ]
+    },
     {
       "build": 208,
       "version": "1.58.94.31",

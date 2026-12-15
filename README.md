@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.58.94.31 | 208 | [Vitalbuch-1.58.94.31.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.58.94.31.apk) | `a630d9ac43e124923bc0fc195e639c7f3d46a50efdea94c8979456f07c2c1073` |
+| 1.58.94.35 | 209 | [Vitalbuch-1.58.94.35.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.58.94.35.apk) | `70b59013144f0fa0a63b1b6a8b1de40be82b7bc68d8d501da36cd3e9c144380a` |
 
 Stand: 15.12.2026
 
@@ -20,7 +20,10 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Nachholen: Frist in Stunden und stündliche Erinnerung
+- Bugfix: Erinnerung verschwindet nach dem Abhaken
+- Bugfix: Nach Mitternacht zeigt das Tagebuch den neuen Tag
+- Bugfix: Käse mit 30 g statt Becher 150 g
+- Bugfix: Unmögliche Körperwerte werden abgewiesen
 
 ## Installieren
 
@@ -61,6 +64,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.58.94.31 | 208 | `a630d9ac43e124923bc0fc195e639c7f3d46a50efdea94c8979456f07c2c1073` |
 | 1.57.94.31 | 207 | `d4f6eb6551ae73454663aa7e4e9bd9e845bbbbe7a0a40c7b8d31bf260db2a659` |
 | 1.56.94.30 | 206 | `5ff24354d5103ce65c508212b2463605dc3c11d0193e8b26c881647c03097e03` |
 | 1.56.93.29 | 205 | `8076ce2f31d6709178db45eab83e43162ce223d22ecc74974121fe938e105093` |
