@@ -1,11 +1,20 @@
 {
-  "version": "1.51.82.26",
-  "build": 196,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.51.82.26.apk",
-  "sha256": "750033e7e1a7b3a2ad4603adf8cf38ed3317dbc658afb988aa34b2cf7d1f027e",
+  "version": "1.53.83.26",
+  "build": 197,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.53.83.26.apk",
+  "sha256": "1bd1c931a86fa95c8004f6815956748ae93cf931b5e0d94cf18c027aa8aabd90",
   "date": "2026-12-15",
-  "commit": "b68a0b644006ad2dc38740dca8d9b52474137ef9",
+  "commit": "bf703beccb20af8b83375d4df8437805154f8458",
   "history": [
+    {
+      "build": 197,
+      "version": "1.53.83.26",
+      "neu": [
+        "Wartezeiten nach falscher PIN",
+        "Markenprodukte aus Open Food Facts importieren",
+        "Spracheingabe im Tagebuch"
+      ]
+    },
     {
       "build": 196,
       "version": "1.51.82.26",

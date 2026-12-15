@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.51.82.26 | 196 | [Vitalbuch-1.51.82.26.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.51.82.26.apk) | `750033e7e1a7b3a2ad4603adf8cf38ed3317dbc658afb988aa34b2cf7d1f027e` |
+| 1.53.83.26 | 197 | [Vitalbuch-1.53.83.26.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.53.83.26.apk) | `1bd1c931a86fa95c8004f6815956748ae93cf931b5e0d94cf18c027aa8aabd90` |
 
 Stand: 15.12.2026
 
@@ -20,8 +20,9 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- QR-Code zur Beta-Seite unter Mehr
-- Update-Prüfung mit „Was ist neu“
+- Wartezeiten nach falscher PIN
+- Markenprodukte aus Open Food Facts importieren
+- Spracheingabe im Tagebuch
 
 ## Installieren
 
@@ -44,12 +45,25 @@ Zum Prüfen durch die Ernährungsberatung: alle Lebensmittel der App mit Nährwe
 [Lebensmitteltabelle.xlsx herunterladen](lebensmittel/Lebensmitteltabelle.xlsx), Anleitung in
 [lebensmittel/README.md](lebensmittel/README.md).
 
+## Markenprodukte
+
+[vitalbuch-markenprodukte.tsv.gz](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/lebensmittel/vitalbuch-markenprodukte.tsv.gz)
+enthält rund 30.000 in Deutschland verkaufte Produkte mit Nährwerten je 100 g und der Gruppe der Ernährungspyramide.
+In der App unter Mehr › Lebensmittel › Markenprodukte erst „Herunterladen“, dann „Importieren“ und diese Datei wählen.
+
+Daten: [Open Food Facts](https://world.openfoodfacts.org), lizenziert unter der
+[Open Database License](https://opendatacommons.org/licenses/odbl/1-0/) (ODbL), einzelne Inhalte unter der
+[Database Contents License](https://opendatacommons.org/licenses/dbcl/1-0/). Dieser Auszug steht ebenfalls unter
+der ODbL. Erzeugt mit `tools/openfoodfacts/kandidaten.py` und `auszug.py` aus dem täglichen Gesamtexport;
+die Gruppen sind aus den Angaben von Open Food Facts abgeleitet und nicht amtlich geprüft.
+
 ## Frühere Versionen
 
 Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Geschichte dieses Repositorys.
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.51.82.26 | 196 | `750033e7e1a7b3a2ad4603adf8cf38ed3317dbc658afb988aa34b2cf7d1f027e` |
 | 1.49.82.26 | 195 | `64e74b3ea9858fd8bcb7ce7f6ff950e48a1ce302e83eefbb2b99aed09da3a353` |
 | 1.48.82.26 | 194 | `58a6489501ce3c9d018408bdc6671c34d07aa85243a0bfd1ccd2c56124f2823a` |
 | 1.47.81.26 | 193 | `fc8935eca0701213ed3078cd477963626ee59c38e6f7afe7fea5bc9538f66155` |
