@@ -1,16 +1,16 @@
-# Vitalbuch Beta
+# VitalDiary Beta
 
 <p align="center"><img src="qr/vitalbuch-beta-qr.png" width="220" alt="QR-Code zu dieser Seite"></p>
-<p align="center">Zum Weitergeben: QR-Code mit der Handykamera scannen, dann öffnet sich diese Seite.</p>
+<p align="center">Zum Weitergeben: QR-Code mit der Kamera des Smartphones scannen, dann öffnet sich diese Seite.</p>
 
-Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundheit“ (bis Dezember 2026
-„Ernährungstagebuch“) zum Herunterladen.
+Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundheit“ (bis Dezember 2026
+„Ernährungstagebuch“, danach kurz „Vitalbuch“) zum Herunterladen.
 
 ## Aktuelle Version
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.76.128.39 | 236 | [Vitalbuch-1.76.128.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.128.39.apk) | `925bb31dc083c8b7f6da5b4d1678a916e459ce0c2460bf3cd06a71faecfaa278` |
+| 1.76.129.39 | 237 | [VitalDiary-1.76.129.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/VitalDiary-1.76.129.39.apk) | `e6e640a5309535c06d1c22d6b323b3cff0740a5462e158db32fe0fae62eafa64` |
 
 Stand: 16.12.2026
 
@@ -20,15 +20,11 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Schreibstil: Regeln festgehalten, Smartphone statt Handy
-- Schreibstil: Texte im Tagebuch überarbeitet
-- Schreibstil: Texte im Fortschritt überarbeitet
-- Schreibstil: Texte unter Mehr, bei Geräten und in der Hilfe
-- Schreibstil: Hinweise im PDF-Bericht
+- App heißt jetzt VitalDiary
 
 ## Installieren
 
-Die APK auf dem Handy herunterladen und öffnen. Fragt Android nach, die Installation aus dieser Quelle erlauben.
+Die APK auf dem Smartphone herunterladen und öffnen. Fragt das System nach, die Installation aus dieser Quelle erlauben.
 Eine ältere Version wird dabei ersetzt, die eingetragenen Daten bleiben erhalten.
 
 ## Prüfen
@@ -65,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.76.128.39 | 236 | `925bb31dc083c8b7f6da5b4d1678a916e459ce0c2460bf3cd06a71faecfaa278` |
 | 1.76.123.39 | 235 | `00bd0420a0fb29efd51646c7352c1e77e57d04c8e507743cee8730c1ef838fdc` |
 | 1.75.121.39 | 234 | `2017ac6ddf08cb8ac285f0d971ab579ccf10bc01aa882ddaa6a5fbfe015b1e43` |
 | 1.74.120.39 | 233 | `656ce4d63b35286c64634c163c08ddb6388bf2f29c6ba40eb23cede95e9517e2` |

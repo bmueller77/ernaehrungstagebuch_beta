@@ -1,11 +1,18 @@
 {
-  "version": "1.76.128.39",
-  "build": 236,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.128.39.apk",
-  "sha256": "925bb31dc083c8b7f6da5b4d1678a916e459ce0c2460bf3cd06a71faecfaa278",
+  "version": "1.76.129.39",
+  "build": 237,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/VitalDiary-1.76.129.39.apk",
+  "sha256": "e6e640a5309535c06d1c22d6b323b3cff0740a5462e158db32fe0fae62eafa64",
   "date": "2026-12-16",
-  "commit": "95911b0de495d8309dbd0cf3c5079e77ed7eca7e",
+  "commit": "d9edb0bc60dc6666e6390f20f6a0a85d4813f356",
   "history": [
+    {
+      "build": 237,
+      "version": "1.76.129.39",
+      "neu": [
+        "App heißt jetzt VitalDiary"
+      ]
+    },
     {
       "build": 236,
       "version": "1.76.128.39",
@@ -239,14 +246,6 @@
       "version": "1.58.94.31",
       "neu": [
         "Nachholen: Frist in Stunden und stündliche Erinnerung"
-      ]
-    },
-    {
-      "build": 207,
-      "version": "1.57.94.31",
-      "neu": [
-        "Bugfix: Hinweis beim Löschen eines benutzten Lebensmittels sichtbar",
-        "Treffer aus der Datenbank mit einem Tipp übernehmen"
       ]
     }
   ]
