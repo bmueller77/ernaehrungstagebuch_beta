@@ -1,11 +1,18 @@
 {
-  "version": "1.72.120.39",
-  "build": 231,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.72.120.39.apk",
-  "sha256": "84fa0637fc3bd9ffb4371758576181e7f6435b9af1beafeef6322583107d1f06",
+  "version": "1.73.120.39",
+  "build": 232,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.73.120.39.apk",
+  "sha256": "01db716c740b8c369ab6458806fa4776d263f93a7c34d66069cf2ab63d97cb9b",
   "date": "2026-12-16",
-  "commit": "474af8a9bdd6cc4b51c1efa433fcf2b11164bcbf",
+  "commit": "da4ffc6d6665e292e12da6cc8f8618704a8d7626",
   "history": [
+    {
+      "build": 232,
+      "version": "1.73.120.39",
+      "neu": [
+        "Blutwerte als Verlauf und im PDF-Bericht"
+      ]
+    },
     {
       "build": 231,
       "version": "1.72.120.39",
@@ -237,15 +244,6 @@
         "Frist beim Nachholen sofort sichtbar",
         "Hinweis, wo sich der Ton der Erinnerungen einstellen lässt",
         "Blattgrün für Hauptknöpfe und gewählten Reiter"
-      ]
-    },
-    {
-      "build": 202,
-      "version": "1.56.87.29",
-      "neu": [
-        "Update-Prüfung nennt den Grund eines Fehlschlags",
-        "Logo im Kopfband mit Schatten und bündig zur Schrift",
-        "Filterleiste im Tagebuch"
       ]
     }
   ]
