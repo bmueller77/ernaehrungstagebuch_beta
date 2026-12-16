@@ -1,11 +1,19 @@
 {
-  "version": "1.59.102.35",
-  "build": 213,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.102.35.apk",
-  "sha256": "9ad338ad34b2e91540f5b9c757a9180115f55de731e81ba15a9b73a97af128a2",
+  "version": "1.59.104.35",
+  "build": 214,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.104.35.apk",
+  "sha256": "3f0f856ac5cb7426d8db22c2c7d6d375a450a4312c1ef892949d8d1495e18424",
   "date": "2026-12-16",
-  "commit": "47c48339b115c6ca3c2363141abf96ab4a0e4f51",
+  "commit": "30cfcfbdab44c8dee4d80c5655e78b5c61860610",
   "history": [
+    {
+      "build": 214,
+      "version": "1.59.104.35",
+      "neu": [
+        "Gesundheitshinweise hängen an einem Schalter im Code",
+        "Blutdruck systolisch und diastolisch statt oben und unten"
+      ]
+    },
     {
       "build": 213,
       "version": "1.59.102.35",
