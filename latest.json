@@ -1,11 +1,18 @@
 {
-  "version": "1.69.117.39",
-  "build": 227,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.117.39.apk",
-  "sha256": "357d88353ea504f2f75f62203cbf9276b95c3213802617b2502534daca59bab1",
+  "version": "1.69.118.39",
+  "build": 228,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.118.39.apk",
+  "sha256": "fe211852b9412ed178004066b7c9aacb4cbf223d93dbcd8827d99ef8b2838565",
   "date": "2026-12-16",
-  "commit": "e9690c935fa58062bda09546d37568fab624a8ac",
+  "commit": "1a4cad858c9d68d52036b8d00c7d51ecf016108d",
   "history": [
+    {
+      "build": 228,
+      "version": "1.69.118.39",
+      "neu": [
+        "Ergänzungen: rioca Kokosdrink zählt auch zu den Getränken"
+      ]
+    },
     {
       "build": 227,
       "version": "1.69.117.39",
@@ -238,15 +245,6 @@
       "version": "1.53.84.29",
       "neu": [
         "Zu sendende Informationen beim Senden an Empfänger"
-      ]
-    },
-    {
-      "build": 198,
-      "version": "1.53.83.29",
-      "neu": [
-        "Bugfix: PDF an Empfänger mit eigener Auswahl",
-        "Bugfix: Startmenge bei kalorienarmen Getränken",
-        "Bugfix: „ein Glas“ per Sprache bei Getränken in ml"
       ]
     }
   ]
