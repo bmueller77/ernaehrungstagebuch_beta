@@ -1,11 +1,18 @@
 {
-  "version": "1.70.118.39",
-  "build": 229,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.70.118.39.apk",
-  "sha256": "805663f42b768140eecbd2138a3fc1ae568644392e23ffe898fba1eb61d4c46a",
+  "version": "1.71.118.39",
+  "build": 230,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.71.118.39.apk",
+  "sha256": "712010dfdc4b220161eae8d9bd57ce0f456c3b96097e1919ffe7d237fe567192",
   "date": "2026-12-16",
-  "commit": "c66b6f713459fe8837276cf0375bc4c309dce8c8",
+  "commit": "2391e9d592319cd6f17a8857d00de5973ef78e14",
   "history": [
+    {
+      "build": 230,
+      "version": "1.71.118.39",
+      "neu": [
+        "Werte ausblenden: Vorzeigemodus mit Auswahl wie beim Bericht"
+      ]
+    },
     {
       "build": 229,
       "version": "1.70.118.39",
@@ -238,13 +245,6 @@
       "neu": [
         "Durchsichtigkeit bis 100 %",
         "Medikamente: „Darf nachgeholt werden“"
-      ]
-    },
-    {
-      "build": 200,
-      "version": "1.54.84.29",
-      "neu": [
-        "Glocke oben rechts mit offenen Erinnerungen von heute"
       ]
     }
   ]

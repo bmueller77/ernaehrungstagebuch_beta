@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.70.118.39 | 229 | [Vitalbuch-1.70.118.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.70.118.39.apk) | `805663f42b768140eecbd2138a3fc1ae568644392e23ffe898fba1eb61d4c46a` |
+| 1.71.118.39 | 230 | [Vitalbuch-1.71.118.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.71.118.39.apk) | `712010dfdc4b220161eae8d9bd57ce0f456c3b96097e1919ffe7d237fe567192` |
 
 Stand: 16.12.2026
 
@@ -20,7 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Verlauf: mehrere Werte zugleich mit Legende, alle Chips sichtbar
+- Werte ausblenden: Vorzeigemodus mit Auswahl wie beim Bericht
 
 ## Installieren
 
@@ -61,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.70.118.39 | 229 | `805663f42b768140eecbd2138a3fc1ae568644392e23ffe898fba1eb61d4c46a` |
 | 1.69.118.39 | 228 | `fe211852b9412ed178004066b7c9aacb4cbf223d93dbcd8827d99ef8b2838565` |
 | 1.69.117.39 | 227 | `357d88353ea504f2f75f62203cbf9276b95c3213802617b2502534daca59bab1` |
 | 1.69.116.39 | 226 | `114c43d16d964c8d344f3976de5feef1fca27ab05c6022650c25533cad3b75de` |
