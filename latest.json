@@ -1,11 +1,18 @@
 {
-  "version": "1.61.106.35",
-  "build": 216,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.61.106.35.apk",
-  "sha256": "ec127018cebe947c88509251a84c6077abada8f6949a75cd5463ac46d0969acb",
+  "version": "1.62.106.35",
+  "build": 217,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.62.106.35.apk",
+  "sha256": "0015eab1b48731587bea8684dd09b31cbaaf9c78a87f96fa7e0ab90e39ff8100",
   "date": "2026-12-16",
-  "commit": "f70f03b6b9e4c5ab6dda332917bf15d3ae0c873b",
+  "commit": "13f3769fd12dfeb94e9a4de5bee6a15186e2e3ec",
   "history": [
+    {
+      "build": 217,
+      "version": "1.62.106.35",
+      "neu": [
+        "„Neu in dieser Version“ unter der installierten Version"
+      ]
+    },
     {
       "build": 216,
       "version": "1.61.106.35",

@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.61.106.35 | 216 | [Vitalbuch-1.61.106.35.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.61.106.35.apk) | `ec127018cebe947c88509251a84c6077abada8f6949a75cd5463ac46d0969acb` |
+| 1.62.106.35 | 217 | [Vitalbuch-1.62.106.35.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.62.106.35.apk) | `0015eab1b48731587bea8684dd09b31cbaaf9c78a87f96fa7e0ab90e39ff8100` |
 
 Stand: 16.12.2026
 
@@ -20,9 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Blutdruck-Ziele als Wochenmittel benannt
-- ⓘ mit Quellen neben Funktionen, die sich auf Studien stützen
-- Körperfett nach Gallagher 2000 einordnen, Geburtsjahr im Profil
+- „Neu in dieser Version“ unter der installierten Version
 
 ## Installieren
 
@@ -63,6 +61,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.61.106.35 | 216 | `ec127018cebe947c88509251a84c6077abada8f6949a75cd5463ac46d0969acb` |
 | 1.59.105.35 | 215 | `358133df71b07dcb3f47ab8e101b0cdc94d95b08df9f2e660927dc8c1793d5b0` |
 | 1.59.104.35 | 214 | `3f0f856ac5cb7426d8db22c2c7d6d375a450a4312c1ef892949d8d1495e18424` |
 | 1.59.102.35 | 213 | `9ad338ad34b2e91540f5b9c757a9180115f55de731e81ba15a9b73a97af128a2` |
