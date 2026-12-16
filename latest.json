@@ -1,11 +1,18 @@
 {
-  "version": "1.69.115.39",
-  "build": 225,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.115.39.apk",
-  "sha256": "18ceb27f7b456a85d171cfdef81a94fa57acdf86a83276952ea88acedb1b824e",
+  "version": "1.69.116.39",
+  "build": 226,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.116.39.apk",
+  "sha256": "114c43d16d964c8d344f3976de5feef1fca27ab05c6022650c25533cad3b75de",
   "date": "2026-12-16",
-  "commit": "f04f067207126ea27d5f93e6f42178507447a64c",
+  "commit": "667b47e2dbd1ecc6e046b04ebf0e9aeff1322e47",
   "history": [
+    {
+      "build": 226,
+      "version": "1.69.116.39",
+      "neu": [
+        "Ergänzungen: rioca Coconut Matcha Kokosdrink"
+      ]
+    },
     {
       "build": 225,
       "version": "1.69.115.39",
@@ -242,14 +249,6 @@
         "Wartezeiten nach falscher PIN",
         "Markenprodukte aus Open Food Facts importieren",
         "Spracheingabe im Tagebuch"
-      ]
-    },
-    {
-      "build": 196,
-      "version": "1.51.82.26",
-      "neu": [
-        "QR-Code zur Beta-Seite unter Mehr",
-        "Update-Prüfung mit „Was ist neu“"
       ]
     }
   ]
