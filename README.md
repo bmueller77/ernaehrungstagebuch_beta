@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.62.107.35 | 218 | [Vitalbuch-1.62.107.35.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.62.107.35.apk) | `856c8813878f02e59d9f63a7565b9eb185faefb85054f9619e1005748a7e69d6` |
+| 1.64.112.35 | 219 | [Vitalbuch-1.64.112.35.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.64.112.35.apk) | `f7c0f8c6888469af87b6c764b2ad612b8381c3d94c2a1c4460268b0fe09c01b4` |
 
 Stand: 16.12.2026
 
@@ -20,7 +20,13 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Geräte Schritt für Schritt einrichten, unten „Speichern“
+- Medikamente: Feld „Wofür“
+- Medikamente: Uhrzeit des Abhakens anzeigen
+- Medikamente: grünes Häkchen beim Abhaken
+- Fortschritt: Tabellen getrennt, Abschnitte zuklappbar und gemerkt
+- Zeitleiste: Posten rechts neben dem Foto
+- Eintrag: Pyramide und Nährwerte nur dieser Mahlzeit
+- Fortschritt: „Messwert eintragen“ mit Auswahl der Werte
 
 ## Installieren
 
@@ -61,6 +67,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.62.107.35 | 218 | `856c8813878f02e59d9f63a7565b9eb185faefb85054f9619e1005748a7e69d6` |
 | 1.62.106.35 | 217 | `0015eab1b48731587bea8684dd09b31cbaaf9c78a87f96fa7e0ab90e39ff8100` |
 | 1.61.106.35 | 216 | `ec127018cebe947c88509251a84c6077abada8f6949a75cd5463ac46d0969acb` |
 | 1.59.105.35 | 215 | `358133df71b07dcb3f47ab8e101b0cdc94d95b08df9f2e660927dc8c1793d5b0` |

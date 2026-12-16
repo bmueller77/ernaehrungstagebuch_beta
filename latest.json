@@ -1,11 +1,24 @@
 {
-  "version": "1.62.107.35",
-  "build": 218,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.62.107.35.apk",
-  "sha256": "856c8813878f02e59d9f63a7565b9eb185faefb85054f9619e1005748a7e69d6",
+  "version": "1.64.112.35",
+  "build": 219,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.64.112.35.apk",
+  "sha256": "f7c0f8c6888469af87b6c764b2ad612b8381c3d94c2a1c4460268b0fe09c01b4",
   "date": "2026-12-16",
-  "commit": "4dae3f83b829833bc2885d0ba9531d5408039f7e",
+  "commit": "24a72e55beb49b550e7d873deb3ed5a7f9661c0d",
   "history": [
+    {
+      "build": 219,
+      "version": "1.64.112.35",
+      "neu": [
+        "Medikamente: Feld „Wofür“",
+        "Medikamente: Uhrzeit des Abhakens anzeigen",
+        "Medikamente: grünes Häkchen beim Abhaken",
+        "Fortschritt: Tabellen getrennt, Abschnitte zuklappbar und gemerkt",
+        "Zeitleiste: Posten rechts neben dem Foto",
+        "Eintrag: Pyramide und Nährwerte nur dieser Mahlzeit",
+        "Fortschritt: „Messwert eintragen“ mit Auswahl der Werte"
+      ]
+    },
     {
       "build": 218,
       "version": "1.62.107.35",
