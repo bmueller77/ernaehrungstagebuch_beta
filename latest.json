@@ -1,11 +1,20 @@
 {
-  "version": "1.71.118.39",
-  "build": 230,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.71.118.39.apk",
-  "sha256": "712010dfdc4b220161eae8d9bd57ce0f456c3b96097e1919ffe7d237fe567192",
+  "version": "1.72.120.39",
+  "build": 231,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.72.120.39.apk",
+  "sha256": "84fa0637fc3bd9ffb4371758576181e7f6435b9af1beafeef6322583107d1f06",
   "date": "2026-12-16",
-  "commit": "2391e9d592319cd6f17a8857d00de5973ef78e14",
+  "commit": "474af8a9bdd6cc4b51c1efa433fcf2b11164bcbf",
   "history": [
+    {
+      "build": 231,
+      "version": "1.72.120.39",
+      "neu": [
+        "Trainings aus Health Connect in der Zeitleiste übernehmen",
+        "Werte ausblenden als eigene Seite unter Mehr",
+        "Ausblenden-Band schmal: Entsperren und Erklärung hinter dem Fragezeichen"
+      ]
+    },
     {
       "build": 230,
       "version": "1.71.118.39",
@@ -237,14 +246,6 @@
         "Update-Prüfung nennt den Grund eines Fehlschlags",
         "Logo im Kopfband mit Schatten und bündig zur Schrift",
         "Filterleiste im Tagebuch"
-      ]
-    },
-    {
-      "build": 201,
-      "version": "1.55.85.29",
-      "neu": [
-        "Durchsichtigkeit bis 100 %",
-        "Medikamente: „Darf nachgeholt werden“"
       ]
     }
   ]
