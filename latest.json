@@ -1,11 +1,22 @@
 {
-  "version": "1.76.123.39",
-  "build": 235,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.123.39.apk",
-  "sha256": "00bd0420a0fb29efd51646c7352c1e77e57d04c8e507743cee8730c1ef838fdc",
+  "version": "1.76.128.39",
+  "build": 236,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.128.39.apk",
+  "sha256": "925bb31dc083c8b7f6da5b4d1678a916e459ce0c2460bf3cd06a71faecfaa278",
   "date": "2026-12-16",
-  "commit": "13b8592d61f4e1ce2252e3c8db807b7518479524",
+  "commit": "95911b0de495d8309dbd0cf3c5079e77ed7eca7e",
   "history": [
+    {
+      "build": 236,
+      "version": "1.76.128.39",
+      "neu": [
+        "Schreibstil: Regeln festgehalten, Smartphone statt Handy",
+        "Schreibstil: Texte im Tagebuch überarbeitet",
+        "Schreibstil: Texte im Fortschritt überarbeitet",
+        "Schreibstil: Texte unter Mehr, bei Geräten und in der Hilfe",
+        "Schreibstil: Hinweise im PDF-Bericht"
+      ]
+    },
     {
       "build": 235,
       "version": "1.76.123.39",
@@ -236,14 +247,6 @@
       "neu": [
         "Bugfix: Hinweis beim Löschen eines benutzten Lebensmittels sichtbar",
         "Treffer aus der Datenbank mit einem Tipp übernehmen"
-      ]
-    },
-    {
-      "build": 206,
-      "version": "1.56.94.30",
-      "neu": [
-        "Bugfix: Lebensmittel-Seite mit großer Schrift wieder vollständig",
-        "Geschirrliste: „Leergewicht: … g“"
       ]
     }
   ]

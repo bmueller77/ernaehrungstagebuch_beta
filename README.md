@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.76.123.39 | 235 | [Vitalbuch-1.76.123.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.123.39.apk) | `00bd0420a0fb29efd51646c7352c1e77e57d04c8e507743cee8730c1ef838fdc` |
+| 1.76.128.39 | 236 | [Vitalbuch-1.76.128.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.128.39.apk) | `925bb31dc083c8b7f6da5b4d1678a916e459ce0c2460bf3cd06a71faecfaa278` |
 
 Stand: 16.12.2026
 
@@ -20,9 +20,11 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Menge auch in ml oder g eintragen
-- Hilfe und häufige Fragen unter Mehr
-- Werte ausblenden: Erklärung im Wortlaut von Björn
+- Schreibstil: Regeln festgehalten, Smartphone statt Handy
+- Schreibstil: Texte im Tagebuch überarbeitet
+- Schreibstil: Texte im Fortschritt überarbeitet
+- Schreibstil: Texte unter Mehr, bei Geräten und in der Hilfe
+- Schreibstil: Hinweise im PDF-Bericht
 
 ## Installieren
 
@@ -63,6 +65,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.76.123.39 | 235 | `00bd0420a0fb29efd51646c7352c1e77e57d04c8e507743cee8730c1ef838fdc` |
 | 1.75.121.39 | 234 | `2017ac6ddf08cb8ac285f0d971ab579ccf10bc01aa882ddaa6a5fbfe015b1e43` |
 | 1.74.120.39 | 233 | `656ce4d63b35286c64634c163c08ddb6388bf2f29c6ba40eb23cede95e9517e2` |
 | 1.73.120.39 | 232 | `01db716c740b8c369ab6458806fa4776d263f93a7c34d66069cf2ab63d97cb9b` |
