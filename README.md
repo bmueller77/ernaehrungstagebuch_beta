@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.67.113.37 | 220 | [Vitalbuch-1.67.113.37.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.67.113.37.apk) | `ad7e063401cf2a854ede5118df1279eb10d84f4e120a068cbf6e042623973afa` |
+| 1.68.113.37 | 221 | [Vitalbuch-1.68.113.37.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.113.37.apk) | `1a57b47e0824eb461139bae56d68d0e4423eb23ff2df16b07315ad8f321cf7d5` |
 
 Stand: 16.12.2026
 
@@ -20,12 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- BLS-Suche findet Zutaten zum Selberkochen
-- Markenprodukte mitgeliefert, Import startet im Download-Ordner
-- Medikamentenplan: Plan der Arztpraxis als Foto oder PDF hinterlegen
-- Fortschritt: Blutwerte aus Laborbefunden von Hand eintragen
-- Messwerte: Hinweis oben in einer Karte statt auf dem Hintergrund
-- Markenprodukte: mitgelieferte Datei auch ohne „.gz“-Endung lesen
+- Fortschritt: weitere Körperumfänge mit Messanleitung
 
 ## Installieren
 
@@ -66,6 +61,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.67.113.37 | 220 | `ad7e063401cf2a854ede5118df1279eb10d84f4e120a068cbf6e042623973afa` |
 | 1.64.112.35 | 219 | `f7c0f8c6888469af87b6c764b2ad612b8381c3d94c2a1c4460268b0fe09c01b4` |
 | 1.62.107.35 | 218 | `856c8813878f02e59d9f63a7565b9eb185faefb85054f9619e1005748a7e69d6` |
 | 1.62.106.35 | 217 | `0015eab1b48731587bea8684dd09b31cbaaf9c78a87f96fa7e0ab90e39ff8100` |

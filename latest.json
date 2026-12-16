@@ -1,11 +1,18 @@
 {
-  "version": "1.67.113.37",
-  "build": 220,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.67.113.37.apk",
-  "sha256": "ad7e063401cf2a854ede5118df1279eb10d84f4e120a068cbf6e042623973afa",
+  "version": "1.68.113.37",
+  "build": 221,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.113.37.apk",
+  "sha256": "1a57b47e0824eb461139bae56d68d0e4423eb23ff2df16b07315ad8f321cf7d5",
   "date": "2026-12-16",
-  "commit": "76dbb01730a9e0283da9f81287b87537585626f7",
+  "commit": "1e2ed1c6cb1a0bdbc926d97b4bc286cb54022fa2",
   "history": [
+    {
+      "build": 221,
+      "version": "1.68.113.37",
+      "neu": [
+        "Fortschritt: weitere Körperumfänge mit Messanleitung"
+      ]
+    },
     {
       "build": 220,
       "version": "1.67.113.37",
