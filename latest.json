@@ -1,11 +1,20 @@
 {
-  "version": "1.75.121.39",
-  "build": 234,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.75.121.39.apk",
-  "sha256": "2017ac6ddf08cb8ac285f0d971ab579ccf10bc01aa882ddaa6a5fbfe015b1e43",
+  "version": "1.76.123.39",
+  "build": 235,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.123.39.apk",
+  "sha256": "00bd0420a0fb29efd51646c7352c1e77e57d04c8e507743cee8730c1ef838fdc",
   "date": "2026-12-16",
-  "commit": "33a5420b464f6be2061cf11e16959816f013a395",
+  "commit": "13b8592d61f4e1ce2252e3c8db807b7518479524",
   "history": [
+    {
+      "build": 235,
+      "version": "1.76.123.39",
+      "neu": [
+        "Menge auch in ml oder g eintragen",
+        "Hilfe und häufige Fragen unter Mehr",
+        "Werte ausblenden: Erklärung im Wortlaut von Björn"
+      ]
+    },
     {
       "build": 234,
       "version": "1.75.121.39",
@@ -235,13 +244,6 @@
       "neu": [
         "Bugfix: Lebensmittel-Seite mit großer Schrift wieder vollständig",
         "Geschirrliste: „Leergewicht: … g“"
-      ]
-    },
-    {
-      "build": 205,
-      "version": "1.56.93.29",
-      "neu": [
-        "Filter „Schlaf“ blendet auch Aufstehen und Zubettgehen aus"
       ]
     }
   ]
