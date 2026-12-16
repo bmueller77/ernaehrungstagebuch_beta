@@ -1,11 +1,18 @@
 {
-  "version": "1.58.94.35",
-  "build": 209,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.58.94.35.apk",
-  "sha256": "70b59013144f0fa0a63b1b6a8b1de40be82b7bc68d8d501da36cd3e9c144380a",
-  "date": "2026-12-15",
-  "commit": "34e51e18c12fd91f6ead97084a86bf69447716da",
+  "version": "1.59.94.35",
+  "build": 210,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.94.35.apk",
+  "sha256": "6f7f6e1a98d7a0125a5b1bc03a311fd5cb929a70747383821c28dbc861093a35",
+  "date": "2026-12-16",
+  "commit": "f3d09f2ddf58db4f690fd43ada1234d42ea1bbaf",
   "history": [
+    {
+      "build": 210,
+      "version": "1.59.94.35",
+      "neu": [
+        "Ziele für BMI und Messwerte mit Warnungen"
+      ]
+    },
     {
       "build": 209,
       "version": "1.58.94.35",
