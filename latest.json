@@ -1,11 +1,18 @@
 {
-  "version": "1.68.115.39",
-  "build": 224,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.115.39.apk",
-  "sha256": "30f8c1b8ce84494717173fd62a84003e5c957690f11fe9a70d1c6e0945145d59",
+  "version": "1.69.115.39",
+  "build": 225,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.115.39.apk",
+  "sha256": "18ceb27f7b456a85d171cfdef81a94fa57acdf86a83276952ea88acedb1b824e",
   "date": "2026-12-16",
-  "commit": "6e981087751f3463cfccdbda776d4783d0213fef",
+  "commit": "f04f067207126ea27d5f93e6f42178507447a64c",
   "history": [
+    {
+      "build": 225,
+      "version": "1.69.115.39",
+      "neu": [
+        "Blutwerte: Abschnitte, Suche, Bereich wie auf dem Befund, hoch und niedrig"
+      ]
+    },
     {
       "build": 224,
       "version": "1.68.115.39",
@@ -243,13 +250,6 @@
       "neu": [
         "QR-Code zur Beta-Seite unter Mehr",
         "Update-Prüfung mit „Was ist neu“"
-      ]
-    },
-    {
-      "build": 195,
-      "version": "1.49.82.26",
-      "neu": [
-        "Nach Updates suchen"
       ]
     }
   ]
