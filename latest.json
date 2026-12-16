@@ -1,11 +1,18 @@
 {
-  "version": "1.68.115.38",
-  "build": 223,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.115.38.apk",
-  "sha256": "91328a550c5b476475f155929e277d7a4a74d148e334e8b7537308e864da50bd",
+  "version": "1.68.115.39",
+  "build": 224,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.115.39.apk",
+  "sha256": "30f8c1b8ce84494717173fd62a84003e5c957690f11fe9a70d1c6e0945145d59",
   "date": "2026-12-16",
-  "commit": "ccc52623ab328aef7c09492710c4b85cdbae64a3",
+  "commit": "6e981087751f3463cfccdbda776d4783d0213fef",
   "history": [
+    {
+      "build": 224,
+      "version": "1.68.115.39",
+      "neu": [
+        "Bericht: „Vitalbuch“ statt „Ernährungstagebuch“ in Betreff, Titel und Dateiname"
+      ]
+    },
     {
       "build": 223,
       "version": "1.68.115.38",
@@ -243,14 +250,6 @@
       "version": "1.49.82.26",
       "neu": [
         "Nach Updates suchen"
-      ]
-    },
-    {
-      "build": 194,
-      "version": "1.48.82.26",
-      "neu": [
-        "„Sicherung“ statt „Backup“",
-        "Durchsichtigkeit von Karten und Balken einstellbar"
       ]
     }
   ]
