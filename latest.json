@@ -1,11 +1,18 @@
 {
-  "version": "1.69.116.39",
-  "build": 226,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.116.39.apk",
-  "sha256": "114c43d16d964c8d344f3976de5feef1fca27ab05c6022650c25533cad3b75de",
+  "version": "1.69.117.39",
+  "build": 227,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.117.39.apk",
+  "sha256": "357d88353ea504f2f75f62203cbf9276b95c3213802617b2502534daca59bab1",
   "date": "2026-12-16",
-  "commit": "667b47e2dbd1ecc6e046b04ebf0e9aeff1322e47",
+  "commit": "e9690c935fa58062bda09546d37568fab624a8ac",
   "history": [
+    {
+      "build": 227,
+      "version": "1.69.117.39",
+      "neu": [
+        "Mengen: ml bis 1 Liter in 50er-, darüber in 100er-Schritten"
+      ]
+    },
     {
       "build": 226,
       "version": "1.69.116.39",
@@ -240,15 +247,6 @@
         "Bugfix: PDF an Empfänger mit eigener Auswahl",
         "Bugfix: Startmenge bei kalorienarmen Getränken",
         "Bugfix: „ein Glas“ per Sprache bei Getränken in ml"
-      ]
-    },
-    {
-      "build": 197,
-      "version": "1.53.83.26",
-      "neu": [
-        "Wartezeiten nach falscher PIN",
-        "Markenprodukte aus Open Food Facts importieren",
-        "Spracheingabe im Tagebuch"
       ]
     }
   ]
