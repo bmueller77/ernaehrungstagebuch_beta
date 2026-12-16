@@ -1,11 +1,19 @@
 {
-  "version": "1.59.99.35",
-  "build": 211,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.99.35.apk",
-  "sha256": "4927ffceddc55f056fd70ea106ba1f90007bca8e86882ababab77d3a8bf54721",
+  "version": "1.59.101.35",
+  "build": 212,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.101.35.apk",
+  "sha256": "bde6bcd417c7622450cd558826338bb6c0195b9ce65111ad19a87fcac961ac8b",
   "date": "2026-12-16",
-  "commit": "2b6026f877c0937b6a5111857bcf6d4d39099b89",
+  "commit": "0cb9b7cd3cda1863754d18a487ef3d001264fa0d",
   "history": [
+    {
+      "build": 212,
+      "version": "1.59.101.35",
+      "neu": [
+        "Bauchumfang ohne Einordnung und ohne Grenzlinien",
+        "BMI-Hinweise mit Körperfett und Muskelmasse nur fürs Untergewicht"
+      ]
+    },
     {
       "build": 211,
       "version": "1.59.99.35",
