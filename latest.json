@@ -1,11 +1,19 @@
 {
-  "version": "1.74.120.39",
-  "build": 233,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.74.120.39.apk",
-  "sha256": "656ce4d63b35286c64634c163c08ddb6388bf2f29c6ba40eb23cede95e9517e2",
+  "version": "1.75.121.39",
+  "build": 234,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.75.121.39.apk",
+  "sha256": "2017ac6ddf08cb8ac285f0d971ab579ccf10bc01aa882ddaa6a5fbfe015b1e43",
   "date": "2026-12-16",
-  "commit": "0378f01268a512e298fa05b96eedb00b275a0c92",
+  "commit": "33a5420b464f6be2061cf11e16959816f013a395",
   "history": [
+    {
+      "build": 234,
+      "version": "1.75.121.39",
+      "neu": [
+        "Laborbefunde optional als Anhang im PDF-Bericht",
+        "Ein Knopf „Eintragen“ im Fortschritt mit eigenen Reitern"
+      ]
+    },
     {
       "build": 233,
       "version": "1.74.120.39",
@@ -234,13 +242,6 @@
       "version": "1.56.93.29",
       "neu": [
         "Filter „Schlaf“ blendet auch Aufstehen und Zubettgehen aus"
-      ]
-    },
-    {
-      "build": 204,
-      "version": "1.56.92.29",
-      "neu": [
-        "Update-Knopf zeigt eine gefundene Version gleich oben"
       ]
     }
   ]
