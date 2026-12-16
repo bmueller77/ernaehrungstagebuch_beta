@@ -1,11 +1,18 @@
 {
-  "version": "1.62.106.35",
-  "build": 217,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.62.106.35.apk",
-  "sha256": "0015eab1b48731587bea8684dd09b31cbaaf9c78a87f96fa7e0ab90e39ff8100",
+  "version": "1.62.107.35",
+  "build": 218,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.62.107.35.apk",
+  "sha256": "856c8813878f02e59d9f63a7565b9eb185faefb85054f9619e1005748a7e69d6",
   "date": "2026-12-16",
-  "commit": "13f3769fd12dfeb94e9a4de5bee6a15186e2e3ec",
+  "commit": "4dae3f83b829833bc2885d0ba9531d5408039f7e",
   "history": [
+    {
+      "build": 218,
+      "version": "1.62.107.35",
+      "neu": [
+        "Geräte Schritt für Schritt einrichten, unten „Speichern“"
+      ]
+    },
     {
       "build": 217,
       "version": "1.62.106.35",
