@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.59.94.35 | 210 | [Vitalbuch-1.59.94.35.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.94.35.apk) | `6f7f6e1a98d7a0125a5b1bc03a311fd5cb929a70747383821c28dbc861093a35` |
+| 1.59.99.35 | 211 | [Vitalbuch-1.59.99.35.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.99.35.apk) | `4927ffceddc55f056fd70ea106ba1f90007bca8e86882ababab77d3a8bf54721` |
 
 Stand: 16.12.2026
 
@@ -20,7 +20,11 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Ziele für BMI und Messwerte mit Warnungen
+- Warnungen mit den offiziellen Fachbegriffen
+- Blutzucker nüchtern nicht mehr als Ziel
+- Hinweise in drei Stufen: Info, Warnung, Gefahr
+- Grenzwerte als rot gestrichelte Linien in den Verläufen
+- Ziel im Verlauf grün gestrichelt
 
 ## Installieren
 
@@ -61,6 +65,7 @@ Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Gesch
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.59.94.35 | 210 | `6f7f6e1a98d7a0125a5b1bc03a311fd5cb929a70747383821c28dbc861093a35` |
 | 1.58.94.35 | 209 | `70b59013144f0fa0a63b1b6a8b1de40be82b7bc68d8d501da36cd3e9c144380a` |
 | 1.58.94.31 | 208 | `a630d9ac43e124923bc0fc195e639c7f3d46a50efdea94c8979456f07c2c1073` |
 | 1.57.94.31 | 207 | `d4f6eb6551ae73454663aa7e4e9bd9e845bbbbe7a0a40c7b8d31bf260db2a659` |

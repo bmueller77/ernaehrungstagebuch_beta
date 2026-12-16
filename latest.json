@@ -1,11 +1,22 @@
 {
-  "version": "1.59.94.35",
-  "build": 210,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.94.35.apk",
-  "sha256": "6f7f6e1a98d7a0125a5b1bc03a311fd5cb929a70747383821c28dbc861093a35",
+  "version": "1.59.99.35",
+  "build": 211,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.99.35.apk",
+  "sha256": "4927ffceddc55f056fd70ea106ba1f90007bca8e86882ababab77d3a8bf54721",
   "date": "2026-12-16",
-  "commit": "f3d09f2ddf58db4f690fd43ada1234d42ea1bbaf",
+  "commit": "2b6026f877c0937b6a5111857bcf6d4d39099b89",
   "history": [
+    {
+      "build": 211,
+      "version": "1.59.99.35",
+      "neu": [
+        "Warnungen mit den offiziellen Fachbegriffen",
+        "Blutzucker nüchtern nicht mehr als Ziel",
+        "Hinweise in drei Stufen: Info, Warnung, Gefahr",
+        "Grenzwerte als rot gestrichelte Linien in den Verläufen",
+        "Ziel im Verlauf grün gestrichelt"
+      ]
+    },
     {
       "build": 210,
       "version": "1.59.94.35",
