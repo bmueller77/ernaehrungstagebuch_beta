@@ -1,11 +1,18 @@
 {
-  "version": "1.59.104.35",
-  "build": 214,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.104.35.apk",
-  "sha256": "3f0f856ac5cb7426d8db22c2c7d6d375a450a4312c1ef892949d8d1495e18424",
+  "version": "1.59.105.35",
+  "build": 215,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.105.35.apk",
+  "sha256": "358133df71b07dcb3f47ab8e101b0cdc94d95b08df9f2e660927dc8c1793d5b0",
   "date": "2026-12-16",
-  "commit": "30cfcfbdab44c8dee4d80c5655e78b5c61860610",
+  "commit": "0190ad28b9ed94d51fd97bb622538bdfd42fcea7",
   "history": [
+    {
+      "build": 215,
+      "version": "1.59.105.35",
+      "neu": [
+        "Puls (optional) statt (freiwillig)"
+      ]
+    },
     {
       "build": 214,
       "version": "1.59.104.35",
