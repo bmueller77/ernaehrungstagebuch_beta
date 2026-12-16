@@ -1,11 +1,20 @@
 {
-  "version": "1.59.105.35",
-  "build": 215,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.59.105.35.apk",
-  "sha256": "358133df71b07dcb3f47ab8e101b0cdc94d95b08df9f2e660927dc8c1793d5b0",
+  "version": "1.61.106.35",
+  "build": 216,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.61.106.35.apk",
+  "sha256": "ec127018cebe947c88509251a84c6077abada8f6949a75cd5463ac46d0969acb",
   "date": "2026-12-16",
-  "commit": "0190ad28b9ed94d51fd97bb622538bdfd42fcea7",
+  "commit": "f70f03b6b9e4c5ab6dda332917bf15d3ae0c873b",
   "history": [
+    {
+      "build": 216,
+      "version": "1.61.106.35",
+      "neu": [
+        "Blutdruck-Ziele als Wochenmittel benannt",
+        "ⓘ mit Quellen neben Funktionen, die sich auf Studien stützen",
+        "Körperfett nach Gallagher 2000 einordnen, Geburtsjahr im Profil"
+      ]
+    },
     {
       "build": 215,
       "version": "1.59.105.35",
