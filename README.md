@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.68.115.37 | 222 | [Vitalbuch-1.68.115.37.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.115.37.apk) | `fa866681d7c454e80558679ceb4c0f58fe7e41c9a4e5bc8cbc4d1f2776f66427` |
+| 1.68.115.38 | 223 | [Vitalbuch-1.68.115.38.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.115.38.apk) | `91328a550c5b476475f155929e277d7a4a74d148e334e8b7537308e864da50bd` |
 
 Stand: 16.12.2026
 
@@ -20,8 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- PDF-Bericht: Körperumfänge als eigene Tabelle
-- Messung: Schaubild der Messstellen von vorn und von der Seite
+- Updates: vor dem Herunterladen neu prüfen statt alten Link öffnen
 
 ## Installieren
 
@@ -58,10 +57,11 @@ die Gruppen sind aus den Angaben von Open Food Facts abgeleitet und nicht amtlic
 
 ## Frühere Versionen
 
-Im Ordner `apk/` liegt nur die neueste Version. Ältere APKs stehen in der Geschichte dieses Repositorys.
+Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der Geschichte dieses Repositorys.
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.68.115.37 | 222 | `fa866681d7c454e80558679ceb4c0f58fe7e41c9a4e5bc8cbc4d1f2776f66427` |
 | 1.68.113.37 | 221 | `1a57b47e0824eb461139bae56d68d0e4423eb23ff2df16b07315ad8f321cf7d5` |
 | 1.67.113.37 | 220 | `ad7e063401cf2a854ede5118df1279eb10d84f4e120a068cbf6e042623973afa` |
 | 1.64.112.35 | 219 | `f7c0f8c6888469af87b6c764b2ad612b8381c3d94c2a1c4460268b0fe09c01b4` |

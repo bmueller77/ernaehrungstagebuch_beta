@@ -1,11 +1,18 @@
 {
-  "version": "1.68.115.37",
-  "build": 222,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.115.37.apk",
-  "sha256": "fa866681d7c454e80558679ceb4c0f58fe7e41c9a4e5bc8cbc4d1f2776f66427",
+  "version": "1.68.115.38",
+  "build": 223,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.68.115.38.apk",
+  "sha256": "91328a550c5b476475f155929e277d7a4a74d148e334e8b7537308e864da50bd",
   "date": "2026-12-16",
-  "commit": "9a4fc6ef60e71d16cc8127b646338a9385bbf3f5",
+  "commit": "ccc52623ab328aef7c09492710c4b85cdbae64a3",
   "history": [
+    {
+      "build": 223,
+      "version": "1.68.115.38",
+      "neu": [
+        "Updates: vor dem Herunterladen neu prüfen statt alten Link öffnen"
+      ]
+    },
     {
       "build": 222,
       "version": "1.68.115.37",
@@ -244,25 +251,6 @@
       "neu": [
         "„Sicherung“ statt „Backup“",
         "Durchsichtigkeit von Karten und Balken einstellbar"
-      ]
-    },
-    {
-      "build": 193,
-      "version": "1.47.81.26",
-      "neu": [
-        "Ausführlichere Erinnerungen mit „Später“",
-        "Nachfrage, bevor ein Eintrag verloren geht",
-        "Eindeutige Knöpfe unter Fortschritt",
-        "Kürzere Hinweistexte",
-        "„Nicht nötig“ zählt nicht als genommen",
-        "Backup einrichten verständlicher",
-        "„Bericht senden“ statt „PDF-Export“",
-        "Hinweisschrift etwas größer",
-        "Lebensmittel anlegen einfacher",
-        "Knöpfe im Tagebuch leichter zu treffen",
-        "Grauer „Speichern“-Knopf beim Messwert erklärt",
-        "Uhrzeit auch eintippen",
-        "Assistent: Knöpfe fest unten"
       ]
     }
   ]
