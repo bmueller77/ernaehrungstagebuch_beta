@@ -1,11 +1,18 @@
 {
-  "version": "1.69.118.39",
-  "build": 228,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.118.39.apk",
-  "sha256": "fe211852b9412ed178004066b7c9aacb4cbf223d93dbcd8827d99ef8b2838565",
+  "version": "1.70.118.39",
+  "build": 229,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.70.118.39.apk",
+  "sha256": "805663f42b768140eecbd2138a3fc1ae568644392e23ffe898fba1eb61d4c46a",
   "date": "2026-12-16",
-  "commit": "1a4cad858c9d68d52036b8d00c7d51ecf016108d",
+  "commit": "c66b6f713459fe8837276cf0375bc4c309dce8c8",
   "history": [
+    {
+      "build": 229,
+      "version": "1.70.118.39",
+      "neu": [
+        "Verlauf: mehrere Werte zugleich mit Legende, alle Chips sichtbar"
+      ]
+    },
     {
       "build": 228,
       "version": "1.69.118.39",
@@ -238,13 +245,6 @@
       "version": "1.54.84.29",
       "neu": [
         "Glocke oben rechts mit offenen Erinnerungen von heute"
-      ]
-    },
-    {
-      "build": 199,
-      "version": "1.53.84.29",
-      "neu": [
-        "Zu sendende Informationen beim Senden an Empfänger"
       ]
     }
   ]

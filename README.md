@@ -10,7 +10,7 @@ Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundhe
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.69.118.39 | 228 | [Vitalbuch-1.69.118.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.69.118.39.apk) | `fe211852b9412ed178004066b7c9aacb4cbf223d93dbcd8827d99ef8b2838565` |
+| 1.70.118.39 | 229 | [Vitalbuch-1.70.118.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.70.118.39.apk) | `805663f42b768140eecbd2138a3fc1ae568644392e23ffe898fba1eb61d4c46a` |
 
 Stand: 16.12.2026
 
@@ -20,7 +20,7 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- Ergänzungen: rioca Kokosdrink zählt auch zu den Getränken
+- Verlauf: mehrere Werte zugleich mit Legende, alle Chips sichtbar
 
 ## Installieren
 
@@ -61,6 +61,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.69.118.39 | 228 | `fe211852b9412ed178004066b7c9aacb4cbf223d93dbcd8827d99ef8b2838565` |
 | 1.69.117.39 | 227 | `357d88353ea504f2f75f62203cbf9276b95c3213802617b2502534daca59bab1` |
 | 1.69.116.39 | 226 | `114c43d16d964c8d344f3976de5feef1fca27ab05c6022650c25533cad3b75de` |
 | 1.69.115.39 | 225 | `18ceb27f7b456a85d171cfdef81a94fa57acdf86a83276952ea88acedb1b824e` |
