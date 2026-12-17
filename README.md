@@ -1,18 +1,22 @@
-# VitalDiary Beta
+# Vitalbuch
+
+> **Umgezogen:** Neue Versionen gibt es unter **[github.com/bmueller77/VitalDiary](https://github.com/bmueller77/VitalDiary)**. Die App heißt dort
+> VitalDiary. Die Version hier (1.76.131.39) sucht bereits dort nach Updates, wenn unter Mehr › Updates die
+> Update-Prüfung eingeschaltet ist.
 
 <p align="center"><img src="qr/vitalbuch-beta-qr.png" width="220" alt="QR-Code zu dieser Seite"></p>
 <p align="center">Zum Weitergeben: QR-Code mit der Kamera des Smartphones scannen, dann öffnet sich diese Seite.</p>
 
-Hier liegen Testversionen der Android-App „VitalDiary – Ernährung & Gesundheit“ (bis Dezember 2026
+Hier liegen Testversionen der Android-App „Vitalbuch – Ernährung & Gesundheit“ (bis Dezember 2026
 „Ernährungstagebuch“, danach kurz „Vitalbuch“) zum Herunterladen.
 
 ## Aktuelle Version
 
 | Version | Build | Datei | SHA-256 |
 |---|---|---|---|
-| 1.76.129.39 | 237 | [VitalDiary-1.76.129.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/VitalDiary-1.76.129.39.apk) | `e6e640a5309535c06d1c22d6b323b3cff0740a5462e158db32fe0fae62eafa64` |
+| 1.76.131.39 | 238 | [Vitalbuch-1.76.131.39.apk](https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.131.39.apk) | `151c9712a59197c1d156689b68c5293df8f47d616d17e17117150a8106cd3d3e` |
 
-Stand: 16.12.2026
+Stand: 17.12.2026
 
 **Gibt es ein Update?** In der App steht unter Mehr › Updates die installierte Build-Nummer. Ist die
 Build-Nummer hier oben höher, auf den Dateinamen tippen: Die neue Version wird heruntergeladen. Mit eingeschalteter
@@ -20,7 +24,8 @@ Update-Prüfung meldet die App neue Versionen selbst.
 
 ### Was ist neu
 
-- App heißt jetzt VitalDiary
+- Neue Adressen: Download, Updates und Feedback in VitalDiary
+- Übergangsversion: angezeigter Name noch Vitalbuch
 
 ## Installieren
 
@@ -61,6 +66,7 @@ Im Ordner `apk/` liegen die drei neuesten Versionen. Ältere APKs stehen in der 
 
 | Version | Build | SHA-256 |
 |---|---|---|
+| 1.76.129.39 | 237 | `e6e640a5309535c06d1c22d6b323b3cff0740a5462e158db32fe0fae62eafa64` |
 | 1.76.128.39 | 236 | `925bb31dc083c8b7f6da5b4d1678a916e459ce0c2460bf3cd06a71faecfaa278` |
 | 1.76.123.39 | 235 | `00bd0420a0fb29efd51646c7352c1e77e57d04c8e507743cee8730c1ef838fdc` |
 | 1.75.121.39 | 234 | `2017ac6ddf08cb8ac285f0d971ab579ccf10bc01aa882ddaa6a5fbfe015b1e43` |

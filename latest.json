@@ -1,11 +1,19 @@
 {
-  "version": "1.76.129.39",
-  "build": 237,
-  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/VitalDiary-1.76.129.39.apk",
-  "sha256": "e6e640a5309535c06d1c22d6b323b3cff0740a5462e158db32fe0fae62eafa64",
-  "date": "2026-12-16",
-  "commit": "d9edb0bc60dc6666e6390f20f6a0a85d4813f356",
+  "version": "1.76.131.39",
+  "build": 238,
+  "apk": "https://github.com/bmueller77/ernaehrungstagebuch_beta/raw/main/apk/Vitalbuch-1.76.131.39.apk",
+  "sha256": "151c9712a59197c1d156689b68c5293df8f47d616d17e17117150a8106cd3d3e",
+  "date": "2026-12-17",
+  "commit": "d04e81628f402ff79b1486b5a7dfbd356aabd88e",
   "history": [
+    {
+      "build": 238,
+      "version": "1.76.131.39",
+      "neu": [
+        "Neue Adressen: Download, Updates und Feedback in VitalDiary",
+        "Übergangsversion: angezeigter Name noch Vitalbuch"
+      ]
+    },
     {
       "build": 237,
       "version": "1.76.129.39",
@@ -239,13 +247,6 @@
         "Bugfix: Nach Mitternacht zeigt das Tagebuch den neuen Tag",
         "Bugfix: Käse mit 30 g statt Becher 150 g",
         "Bugfix: Unmögliche Körperwerte werden abgewiesen"
-      ]
-    },
-    {
-      "build": 208,
-      "version": "1.58.94.31",
-      "neu": [
-        "Nachholen: Frist in Stunden und stündliche Erinnerung"
       ]
     }
   ]
